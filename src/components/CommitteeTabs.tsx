@@ -3,8 +3,8 @@ import { COMMITTEES } from "@/lib/conference-data";
 
 const TABS = [
   { id: "international" as const, label: "International Advisory" },
-  { id: "national" as const, label: "National Organizing" },
-  { id: "local" as const, label: "Local Organizing" },
+  { id: "national" as const, label: "National Organising" },
+  { id: "local" as const, label: "Local Organising" },
 ];
 
 export function CommitteeTabs() {
