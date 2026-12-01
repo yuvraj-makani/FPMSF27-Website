@@ -114,7 +114,7 @@ function Home() {
           FPMSF'27 brings together the global community of polymer scientists, membrane technologists,
           chemical engineers and clean-energy researchers to address the most urgent challenges of our
           time — clean water, renewable energy, and a net-zero carbon future. The conference is hosted
-          by the Department of Polymer and Process Engineering, IIT Roorkee Saharanpur Campus.
+          by the Department of Polymer and Process Engineering, IIT Roorkee, Saharanpur Campus.
         </p>
         <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4">
           {ABOUT_PILLARS.map((p, i) => (
@@ -172,7 +172,7 @@ function Home() {
       </Section>
 
       {/* ORGANIZERS */}
-      <Section id="organizers" eyebrow="Leadership" title="Key organizers">
+      <Section id="organizers" eyebrow="Leadership" title="Key organisers">
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5">
           {ORGANIZERS.map((o, i) => (
             <div
