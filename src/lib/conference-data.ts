@@ -29,7 +29,7 @@ export const ORGANIZERS = [
   { role: "Convenor", name: "Prof. S. Chattopadhyay", photo: org2, affil: "IIT Roorkee, Saharanpur" },
   { role: "Co-Convenor", name: "Prof. A. Maiti", photo: org3, affil: "DPPE, IIT Roorkee" },
   { role: "Co-Convenor", name: "Prof. A. Bandyopadhyay", photo: org4, affil: "DPPE, IIT Roorkee" },
-  { role: "Organizing Secretary", name: "Prof. V. K. Shahi", photo: org5, affil: "DPPE, IIT Roorkee" },
+  { role: "Organising Secretary", name: "Prof. V. K. Shahi", photo: org5, affil: "DPPE, IIT Roorkee" },
 ];
 
 export const SPEAKERS: { name: string; institution: string }[] = [
