@@ -296,8 +296,10 @@ function Home() {
               Selected papers in Elsevier & Wiley journals
             </h3>
             <p className="mt-3 text-muted-foreground max-w-2xl">
-              Selected papers may be considered for publication in reputed Elsevier and Wiley indexed
-              journals after a rigorous peer-review process. Authors will be invited following the conference.
+              Selected papers may be considered for 
+              publication in reputed journals published by Elsevier, Wiley, the Royal Society of 
+              Chemistry (RSC), and Springer, subject to a rigorous peer-review process.
+              Authors of selected papers will be invited following the conference.
             </p>
           </div>
           <div className="grid grid-cols-2 gap-3">
