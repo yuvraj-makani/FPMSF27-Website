@@ -5,7 +5,7 @@ import org4 from "@/assets/organizer-4.jpg";
 import org5 from "@/assets/organizer-5.jpg";
 
 export const TOPICS = [
-  "Recent Advancement in Advanced Polymers / Materials",
+  "Recent Advancements in Advanced Polymers / Materials",
   "Design and Synthesis of Novel Functional Polymers",
   "Polymer Blends and Composites",
   "Polymer Modelling and Simulation",
@@ -67,7 +67,6 @@ export const SPEAKERS: { name: string; institution: string }[] = [
   { name: "Dr. P. Damaraju", institution: "ONGC, OECT" },
   { name: "Dr. S. Sridhar", institution: "CSIR IICT, Hyderabad" },
   { name: "Dr. B. P. Tripathi", institution: "IIT Delhi" },
-  { name: "Dr. P. K. Sahoo", institution: "NIH Roorkee" },
   { name: "Dr. P. K. Prajapati", institution: "Ben-Gurion University, Israel" },
   { name: "Dr. Sankha Karmakar", institution: "IIT, Chennai" },
   { name: "Dr. Bhaskar Deka", institution: "IIT Roorkee" },
