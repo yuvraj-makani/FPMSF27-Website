@@ -278,7 +278,8 @@ function Home() {
               icfpmsf@gmail.com
             </a>
             <p className="mt-4 text-sm text-white/80">
-              Submissions close: 31 January 2027. \n Selected abstracts will be considered for oral or poster presentation.
+              Submissions close: 31 January 2027.
+              Selected abstracts will be considered for oral or poster presentation.
             </p>
             <a href="https://forms.gle/SKP2WSGUtxA5f8Cx7" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white text-navy-deep text-sm font-semibold hover:bg-gold transition">
               <FileText size={14} /> Submit Abstract
