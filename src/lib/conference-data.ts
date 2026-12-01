@@ -1,8 +1,8 @@
-import org1 from "@/assets/organizer-1.jpg";
-import org2 from "@/assets/organizer-2.jpg";
-import org3 from "@/assets/organizer-3.jpg";
-import org4 from "@/assets/organizer-4.jpg";
-import org5 from "@/assets/organizer-5.jpg";
+import org1 from "@/assets/Screenshot 2026-12-01 at 23.20.59.png";
+import org2 from "@/assets/Screenshot 2026-12-01 at 23.21.07.png";
+import org3 from "@/assets/Screenshot 2026-12-01 at 23.21.14.png";
+import org4 from "@/assets/Screenshot 2026-12-01 at 23.21.20.png";
+import org5 from "@/assets/Screenshot 2026-12-01 at 23.21.27.png";
 
 export const TOPICS = [
   "Recent Advancements in Advanced Polymers / Materials",
