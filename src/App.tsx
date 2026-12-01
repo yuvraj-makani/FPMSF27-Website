@@ -209,7 +209,7 @@ function Home() {
       </Section>
 
       {/* COMMITTEES */}
-      <Section id="committees" eyebrow="Committees" title="The people behind FPMSF'27">
+      <Section id="committees" eyebrow="Committees" title="People behind FPMSF'27">
         <CommitteeTabs />
       </Section>
 
@@ -257,8 +257,8 @@ function Home() {
                 "Maximum 300 words, single page format",
                 "MS Word (.docx) submissions only",
                 "Times New Roman, 12 pt, single-spaced",
-                "Figures and tables permitted within the page",
-                "Include title, authors, affiliations & corresponding email",
+                "Figures and tables are permitted within the page",
+                "Include the title, author, affiliation, and corresponding author's email address",
               ].map((g) => (
                 <li key={g} className="flex items-start gap-3 text-sm text-foreground">
                   <span className="mt-0.5 h-5 w-5 shrink-0 rounded-full bg-accent/10 text-accent grid place-items-center">
@@ -351,7 +351,7 @@ function Home() {
             </div>
             <div className="grid sm:grid-cols-2 gap-4 text-sm">
               <InfoRow icon={MapPinned} label="Address" value="Paper Mill Road, Saharanpur – 247001, UP, India" />
-              <InfoRow icon={MapPin} label="Nearest Railway" value="Saharanpur Junction (5 km)" />
+              <InfoRow icon={MapPin} label="Nearest Railway Station" value="Saharanpur Junction (5 km)" />
               <InfoRow icon={Globe2} label="Nearest Airport" value="IGI, New Delhi (180 km)" />
               <InfoRow icon={Building2} label="Hotels" value="Multiple options within 3 km radius" />
             </div>
@@ -381,7 +381,7 @@ function Home() {
             <div className="mt-8 grid grid-cols-3 gap-4">
               {[
                 { v: "40+", l: "Faculty & researchers" },
-                { v: "150+", l: "Active publications / yr" },
+                { v: "150+", l: "Active publications per year" },
                 { v: "25+", l: "Industry collaborations" },
               ].map((s) => (
                 <div key={s.l} className="glass-dark rounded-xl p-4 text-center">
@@ -445,8 +445,8 @@ function Home() {
             </div>
             <p className="mt-5 text-sm text-white/70 max-w-md leading-relaxed">
               International Conference on Functional Polymers and Membranes for a Sustainable Future —
-              bridging materials science with clean technologies, 18 Feb – 19 Feb 2027.
-            </p>
+              Bridging Materials Science with Clean Technologies, 25–26 Feb 2027.
+             </p>
           </div>
           <FooterCol title="Quick Links" links={[["About", "#about"], ["Speakers", "#speakers"], ["Register", "#register"], ["Venue", "#venue"]]} />
           <FooterCol title="Conference" links={[["Topics", "#topics"], ["Abstract", "#abstract"], ["Sponsorship", "#sponsorship"], ["Contact", "#contact"]]} />
