@@ -45,8 +45,8 @@ const PRICING = [
 const SPONSORS = [
   { tier: "Diamond Partner", price: "₹2.0 Lakhs", perks: ["Premier branding", "8 complimentary passes", "Keynote slot", "Exhibition booth (premium)", "Logo on all collaterals"] },
   { tier: "Platinum Partner", price: "₹1.0 Lakh", perks: ["Prominent branding", "4 complimentary passes", "Exhibition booth", "Logo on website & brochure"] },
-  { tier: "Gold Partner", price: "₹0.50 Lakh", perks: ["Branding in venue", "2 complimentary passes", "Logo on brochure"] },
-  { tier: "Silver Partner", price: "₹0.25 Lakh", perks: ["Logo recognition", "1 complimentary pass", "Acknowledgment on website"] },
+  { tier: "Gold Partner", price: "₹0.50 Lakh", perks: ["Branding at the venue", "2 complimentary passes", "Logo on brochure"] },
+  { tier: "Silver Partner", price: "₹0.25 Lakh", perks: ["Logo recognition", "1 complimentary pass", "Acknowledgment on the website"] },
 ];
 
 function Home() {
@@ -278,7 +278,7 @@ function Home() {
               icfpmsf@gmail.com
             </a>
             <p className="mt-4 text-sm text-white/80">
-              Submissions close 31 January 2027. Selected abstracts will be considered for oral or poster presentation.
+              Submissions close: 31 January 2027. \n Selected abstracts will be considered for oral or poster presentation.
             </p>
             <a href="https://forms.gle/SKP2WSGUtxA5f8Cx7" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white text-navy-deep text-sm font-semibold hover:bg-gold transition">
               <FileText size={14} /> Submit Abstract
